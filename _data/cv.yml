@@ -2,9 +2,7 @@
   type: map
   contents:
     - name: Full Name
-      value: Vinsea A V Singh
-    - name: Label
-      value: PhD Candidate
+      value: Vinsea A V Singh, PhD
     - name: Subject
       value: Cognitive & Computational Neuroscience
     - name: email(s)
@@ -22,7 +20,7 @@
   contents:
     - title: PhD in Neuroscience
       institution: National Brain Research Centre (NBRC), India
-      year: 2020 - Present
+      year: 2020 - 2026
     - title: MSc in Neuroscience
       institution: National Brain Research Centre (NBRC), India
       year: 2018 - 2020
