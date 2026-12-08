@@ -5,7 +5,7 @@
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Vinsea
 middle_name: A V
-last_name: Singh
+last_name: Singh, PhD
 email: vinseasingh@gmail.com
 description: vinseasingh@gmail.com, vinsea.b18@nbrc.res.in
 #footer_text: >
@@ -57,7 +57,7 @@ max_width: 980px
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
 og_image: # The site-wide (default for all links) Open Graph preview image
 
@@ -117,7 +117,7 @@ pagination:
   enabled: true
 
 # Comments
-disqus_shortname: martinbulla # put your disqus shortname
+disqus_shortname: vinseasingh # put your disqus shortname
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
